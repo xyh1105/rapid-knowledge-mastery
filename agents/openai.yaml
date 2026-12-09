@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rapid Knowledge Mastery"
+  short_description: "Master useful knowledge quickly through AI-guided practice"
+  default_prompt: "Use $rapid-knowledge-mastery to help me master Java through a practical project."
